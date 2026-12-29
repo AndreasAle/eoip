@@ -1,0 +1,15 @@
+[
+  {"id": "a01", "tag": "TIAP PAGI", "big": "45 FILE EXCEL", "bigTone": "red", "art": "files", "cap": "Tiap pagi, 45 cabang kirim Excel.", "say": "Tiap pagi, empat puluh lima cabang kirim Excel."},
+  {"id": "a02", "tag": "FORMATNYA?", "big": "BEDA SEMUA", "bigTone": "cream", "art": "headers", "cap": "Formatnya beda semua.", "say": "Formatnya? Beda semua."},
+  {"id": "a03", "tag": "AKIBATNYA", "big": "#REF!", "bigTone": "red", "art": "broken", "cap": "Rumus rusak, data dobel,", "say": "Rumus rusak. Data dobel."},
+  {"id": "a04", "tag": "LAPORAN TELAT", "big": "BOS NUNGGU", "bigTone": "yellow", "art": "clock", "cap": "bosnya nunggu sampai siang.", "say": "Laporan telat, bosnya nunggu sampai siang."},
+  {"id": "a05", "tag": "GIMANA KALAU...", "big": "TINGGAL UPLOAD?", "bigTone": "yellow", "art": "upload", "cap": "Gimana kalau tinggal upload?", "say": "Gimana kalau, tinggal upload?"},
+  {"id": "a06", "tag": "KOLOMNYA?", "big": "KEBACA SENDIRI", "bigTone": "cream", "art": "shot:mapping", "cap": "Kolomnya kebaca sendiri,", "say": "Kolomnya kebaca sendiri."},
+  {"id": "a07", "tag": "DATA NGACO?", "big": "DITAHAN DULU", "bigTone": "red", "art": "shot:errors", "cap": "data ngaco ditahan dulu.", "say": "Data yang ngaco, ditahan dulu."},
+  {"id": "a08", "tag": "HASILNYA", "big": "DASHBOARD LIVE", "bigTone": "yellow", "art": "kpis", "cap": "Dashboard langsung update.", "say": "Dashboard langsung update."},
+  {"id": "a09", "tag": "CABANG DI BAWAH 80%?", "big": "MANAJER DIKABARIN", "bigTone": "red", "art": "shot:notif", "cap": "Manajer area langsung dikabarin.", "say": "Cabang di bawah target? Manajer areanya langsung dikabarin. Otomatis."},
+  {"id": "a10", "tag": "LAPORAN?", "big": "SEKALI KLIK", "bigTone": "yellow", "art": "shot:report", "cap": "Laporan PDF? Sekali klik.", "say": "Laporan P D F? Sekali klik."},
+  {"id": "a11", "tag": "SIAPA UBAH APA?", "big": "SEMUA TERCATAT", "bigTone": "cream", "art": "shot:audit", "cap": "Siapa ubah apa, semua tercatat.", "say": "Siapa ubah apa, semua tercatat."},
+  {"id": "a12", "tag": "KAMU MASIH", "big": "REKAP MANUAL?", "bigTone": "red", "art": "person", "cap": "Kamu masih rekap manual?", "say": "Kamu, masih rekap manual?"},
+  {"id": "a13", "kind": "cta", "cap": "", "say": "Tulis, mau, di komentar."}
+]

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.bunny.net/css?family=inter:400,500,600,700" rel="stylesheet">
+<style>
+  html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0f1a2e;font-family:Inter,Arial,sans-serif;color:#fff}
+  .wrap{position:absolute;inset:0;padding:0 180px;display:flex;flex-direction:column;justify-content:center}
+  .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px}
+  .eyebrow{font-size:30px;font-weight:500;color:#8fa3c4;letter-spacing:.02em;margin-bottom:36px;opacity:0;transform:translateY(16px);animation:in .7s .15s forwards}
+  h1{font-size:104px;line-height:1.08;font-weight:700;margin:0;white-space:pre-line;letter-spacing:-.02em;opacity:0;transform:translateY(24px);animation:in .8s .4s forwards}
+  .sub{margin-top:48px;font-size:34px;color:#c7d2e4;opacity:0;animation:in .7s 1s forwards}
+  .bar{width:120px;height:6px;background:#3b82f6;margin-bottom:40px;transform-origin:left;transform:scaleX(0);animation:bar .7s .1s forwards}
+  .brand .logo{display:flex;align-items:center;gap:22px;margin-bottom:44px;opacity:0;animation:in .7s .1s forwards}
+  .brand .mark{width:78px;height:78px;border-radius:14px;background:#2563eb;display:flex;align-items:center;justify-content:center}
+  .brand .name{font-size:44px;font-weight:700}
+  @keyframes in{to{opacity:1;transform:none}}
+  @keyframes bar{to{transform:scaleX(1)}}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="wrap" id="w"></div>
+<script>
+  const p = new URLSearchParams(location.search);
+  const w = document.getElementById('w');
+  const brand = p.get('brand') === '1';
+  w.className = 'wrap' + (brand ? ' brand' : '');
+  w.innerHTML = (brand
+      ? '<div class="logo"><div class="mark"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/><path d="M6 9v6"/></svg></div><div class="name">EOIP</div></div>'
+      : '<div class="bar"></div>')
+    + '<div class="eyebrow"></div><h1></h1>' + (p.get('sub') ? '<div class="sub"></div>' : '');
+  w.querySelector('.eyebrow').textContent = p.get('eyebrow') || '';
+  w.querySelector('h1').textContent = p.get('title') || '';
+  if (p.get('sub')) w.querySelector('.sub').textContent = p.get('sub');
+</script>
+</body>
+</html>
